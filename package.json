@@ -1,0 +1,7 @@
+{
+  "name": "pin-halo",
+  "version": "0.8.24",
+  "description": "pin-halo",
+  "main": "./src/two.js",
+  "license": "MIT"
+}
